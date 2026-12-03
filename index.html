@@ -1029,6 +1029,7 @@ if (saveBtn) {
     if (savingOffline) return;
     if (!("serviceWorker" in navigator) || !navigator.onLine) {
       saveBtn.textContent = navigator.onLine ? "이 브라우저에서는 지원되지 않아요" : "인터넷 연결 후 다시 시도해 주세요";
+      setTimeout(() => { saveBtn.textContent = "사진 오프라인 저장"; }, 4000);
       return;
     }
 
@@ -1055,6 +1056,7 @@ if (saveBtn) {
       saveBtn.textContent = "잠시 후 다시 시도해 주세요";
       saveBtn.disabled = false;
       savingOffline = false;
+      setTimeout(() => { saveBtn.textContent = "사진 오프라인 저장"; }, 4000);
       return;
     }
 
