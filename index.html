@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>비주얼브릿지 베뉴 레퍼런스</title>
+<meta name="description" content="비주얼브릿지 대전·청주 돌스냅 베뉴·작가별 촬영 레퍼런스 아카이브">
+<meta name="robots" content="noindex, nofollow">
+
+<!-- iOS 홈 화면 앱(PWA) -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="베뉴레퍼런스">
+<meta name="application-name" content="베뉴레퍼런스">
+<meta name="theme-color" content="#18181b">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/icon-180.png">
+<link rel="icon" type="image/png" sizes="64x64" href="icons/favicon-64.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+  :root {
+    --bg: #f7f7f5;
+    --surface: #ffffff;
+    --surface-2: #f1f1ee;
+    --text: #18181b;
+    --text-muted: #52525b;
+    --text-subtle: #71717a;
+    --border: #e4e4e7;
+    --accent: #18181b;
+    --accent-fg: #ffffff;
+    --warn-bg: #fef3c7;
+    --warn-text: #92400e;
+    --warn-border: #fde68a;
+    --ok-bg: #ecfdf5;
+    --ok-text: #065f46;
+    --ok-border: #a7f3d0;
+    --info-bg: #eff6ff;
+    --info-text: #1e40af;
+    --info-border: #bfdbfe;
+    --shadow: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+    --radius: 14px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111113;
+      --surface: #1a1a1e;
+      --surface-2: #242429;
+      --text: #f4f4f5;
+      --text-muted: #a1a1aa;
+      --text-subtle: #71717a;
+      --border: #2e2e34;
+      --accent: #f4f4f5;
+      --accent-fg: #111113;
+      --warn-bg: #3b2a08;
+      --warn-text: #fcd34d;
+      --warn-border: #66490b;
+      --ok-bg: #0a2e22;
+      --ok-text: #6ee7b7;
+      --ok-border: #115e45;
+      --info-bg: #172554;
+      --info-text: #93c5fd;
+      --info-border: #1e3a8a;
+      --shadow: 0 1px 3px rgba(0,0,0,0.4);
+    }
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    line-height: 1.5;
+    padding-bottom: calc(32px + env(safe-area-inset-bottom));
+  }
+
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 18px 16px 0;
+  }
+
+  header {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .brand-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  .subtitle {
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  .search-wrap { position: relative; }
+
+  .search-input {
+    width: 100%;
+    padding: 12px 38px 12px 14px;
+    font-size: 15px;
+    font-family: inherit;
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    outline: none;
+    box-shadow: var(--shadow);
+  }
+
+  .search-input:focus { border-color: var(--text-muted); }
+
+  .search-clear {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: var(--surface-2);
+    color: var(--text-muted);
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    font-size: 13px;
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .search-clear.visible { display: flex; }
+
+  .filter-section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .filter-group {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding-bottom: 2px;
+    scrollbar-width: none;
+  }
+  .filter-group::-webkit-scrollbar { display: none; }
+
+  .chip {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text-muted);
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 500;
+    font-family: inherit;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.15s ease;
+  }
+
+  .chip.active {
+    background: var(--accent);
+    color: var(--accent-fg);
+    border-color: var(--accent);
+  }
+
+  .result-meta {
+    font-size: 13px;
+    color: var(--text-subtle);
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  @media (min-width: 680px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1000px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.12s ease;
+  }
+
+  .card:active { transform: scale(0.99); }
+
+  .card-cover {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    background: var(--surface-2);
+    display: block;
+  }
+
+  .card-body {
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+  }
+
+  .card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .venue-name {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: -0.01em;
+  }
+
+  .region-tag {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    padding: 2px 8px;
+    border-radius: 6px;
+    white-space: nowrap;
+  }
+
+  .card-summary {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: auto;
+    padding-top: 4px;
+  }
+
+  .badge {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 7px;
+    border-radius: 6px;
+    border: 1px solid transparent;
+  }
+
+  .badge-ok { background: var(--ok-bg); color: var(--ok-text); border-color: var(--ok-border); }
+  .badge-warn { background: var(--warn-bg); color: var(--warn-text); border-color: var(--warn-border); }
+  .badge-info { background: var(--info-bg); color: var(--info-text); border-color: var(--info-border); }
+  .badge-neutral { background: var(--surface-2); color: var(--text-muted); border-color: var(--border); }
+
+  .empty {
+    text-align: center;
+    padding: 48px 16px;
+    color: var(--text-muted);
+    background: var(--surface);
+    border: 1px dashed var(--border);
+    border-radius: var(--radius);
+    grid-column: 1 / -1;
+  }
+
+  .footer-cta {
+    margin-top: 22px;
+    padding: 16px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .footer-cta p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  .btn-prompt {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 14px;
+    background: var(--accent);
+    color: var(--accent-fg);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 10px;
+    white-space: nowrap;
+  }
+
+  /* Detail Overlay */
+  .detail-overlay {
+    position: fixed;
+    inset: 0;
+    background: var(--bg);
+    z-index: 50;
+    overflow-y: auto;
+    display: none;
+    padding-bottom: calc(36px + env(safe-area-inset-bottom));
+  }
+
+  .detail-overlay.open { display: block; }
+
+  .detail-nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .back-btn {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+  }
+
+  .detail-title-wrap { flex: 1; min-width: 0; }
+
+  .detail-title {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .detail-sub { font-size: 12px; color: var(--text-muted); }
+
+  .detail-content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .info-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .info-row {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: 8px;
+    font-size: 13px;
+  }
+
+  .info-label { color: var(--text-subtle); font-weight: 600; }
+
+  .callout {
+    padding: 12px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    border: 1px solid var(--warn-border);
+    background: var(--warn-bg);
+    color: var(--warn-text);
+  }
+
+  .bullets {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 13px;
+    color: var(--text-muted);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .tabs {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 8px;
+    scrollbar-width: none;
+  }
+  .tabs::-webkit-scrollbar { display: none; }
+
+  .tab-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text-muted);
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .tab-btn.active {
+    background: var(--accent);
+    color: var(--accent-fg);
+    border-color: var(--accent);
+  }
+
+  .photo-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  @media (min-width: 680px) { .photo-list { grid-template-columns: repeat(2, 1fr); } }
+
+  .photo-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+  }
+
+  .photo-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+    background: var(--surface-2);
+  }
+
+  .photo-meta {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .photo-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .photo-concept { font-size: 13px; font-weight: 700; }
+
+  .photo-source {
+    font-size: 11px;
+    color: var(--text-subtle);
+    background: var(--surface-2);
+    padding: 2px 7px;
+    border-radius: 5px;
+    white-space: nowrap;
+  }
+
+  .photo-desc { font-size: 12.5px; color: var(--text-muted); margin: 0; }
+
+  .memo-box textarea {
+    width: 100%;
+    min-height: 86px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 13.5px;
+    resize: vertical;
+  }
+
+  .memo-status { font-size: 11.5px; color: var(--text-subtle); text-align: right; }
+
+  /* Lightbox */
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.94);
+    z-index: 100;
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 16px 16px calc(20px + env(safe-area-inset-bottom));
+    color: #fff;
+  }
+
+  .lightbox.open { display: flex; }
+
+  .lb-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: #d4d4d8;
+  }
+
+  .lb-close {
+    border: 1px solid rgba(255,255,255,0.25);
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    cursor: pointer;
+  }
+
+  .lb-img-wrap {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 0;
+    padding: 10px 0;
+  }
+
+  .lb-img-wrap img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    border-radius: 6px;
+  }
+
+  .lb-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 720px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .lb-caption { font-size: 13px; color: #e4e4e7; line-height: 1.45; }
+
+  .lb-controls { display: flex; justify-content: space-between; gap: 12px; }
+
+  .lb-btn {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.25);
+    background: rgba(255,255,255,0.12);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  /* 홈 화면 앱(PWA) */
+  body.no-scroll { overflow: hidden; }
+
+  button.btn-prompt {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+  }
+
+  button.btn-prompt:disabled { opacity: 0.55; cursor: default; }
+
+  .footer-cta .footer-texts {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1 1 220px;
+    min-width: 0;
+  }
+
+  .footer-cta .footer-texts p { margin: 0; font-size: 13px; color: var(--text-muted); }
+  .footer-cta .footer-texts .footer-sub { font-size: 11.5px; color: var(--text-subtle); }
+
+  .install-hint {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 12px;
+    padding: 12px 14px;
+    background: var(--info-bg);
+    border: 1px solid var(--info-border);
+    border-radius: 12px;
+    font-size: 12.5px;
+    color: var(--info-text);
+    line-height: 1.5;
+  }
+
+  .install-hint[hidden] { display: none; }
+
+  .install-hint .hint-body { flex: 1; min-width: 0; }
+  .install-hint strong { display: block; font-size: 13px; margin-bottom: 2px; }
+
+  .hint-close {
+    flex: none;
+    border: 1px solid currentColor;
+    background: transparent;
+    color: inherit;
+    border-radius: 8px;
+    padding: 4px 9px;
+    font-size: 11.5px;
+    font-family: inherit;
+    cursor: pointer;
+    opacity: 0.8;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand-row">
+        <h1>비주얼브릿지 베뉴 레퍼런스</h1>
+        <span class="subtitle">대전 · 청주 돌스냅 아카이브</span>
+      </div>
+      <div id="installHint" class="install-hint" hidden>
+        <div class="hint-body">
+          <strong>홈 화면에 추가하면 앱처럼 열려요</strong>
+          사파리 하단의 <b>공유</b> 버튼을 누르고 <b>홈 화면에 추가</b>를 선택하세요.
+        </div>
+        <button id="installHintClose" class="hint-close" type="button">닫기</button>
+      </div>
+      <div class="search-wrap">
+        <input id="searchInput" class="search-input" type="search" placeholder="베뉴명, 지역(대전·청주), 조명, 작가(언니의카메라·권용호·환필름 등) 검색...">
+        <button id="clearBtn" class="search-clear" aria-label="검색어 지우기">✕</button>
+      </div>
+      <div class="filter-section">
+        <div class="filter-group" id="regionFilters">
+          <button class="chip active" data-region="all">전체 지역</button>
+          <button class="chip" data-region="대전">대전</button>
+          <button class="chip" data-region="청주">청주</button>
+          <button class="chip" data-region="오송">오송</button>
+        </div>
+        <div class="filter-group" id="authorFilters"></div>
+      </div>
+    </header>
+
+    <div class="result-meta">
+      <span id="resultCount"></span>
+    </div>
+
+    <div id="venueGrid" class="grid"></div>
+
+    <div class="footer-cta">
+      <div class="footer-texts">
+        <p>새 베뉴·작가 레퍼런스는 비주얼브릿지에서 직접 업데이트해 추가합니다.</p>
+        <p class="footer-sub">메모는 이 기기에만 저장되고, 홈 화면 앱으로 열면 오프라인에서도 볼 수 있어요.</p>
+      </div>
+      <button id="saveOfflineBtn" class="btn-prompt" type="button">사진 오프라인 저장</button>
+    </div>
+  </div>
+
+  <!-- Detail Overlay -->
+  <div id="detailOverlay" class="detail-overlay">
+    <div class="detail-nav">
+      <button id="detailBack" class="back-btn">← 목록</button>
+      <div class="detail-title-wrap">
+        <h2 id="detailTitle" class="detail-title"></h2>
+        <div id="detailSub" class="detail-sub"></div>
+      </div>
+    </div>
+    <div id="detailContent" class="detail-content"></div>
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <div class="lb-top">
+      <span id="lbCounter"></span>
+      <button id="lbClose" class="lb-close">닫기</button>
+    </div>
+    <div class="lb-img-wrap">
+      <img id="lbImg" src="" alt="">
+    </div>
+    <div class="lb-bottom">
+      <div id="lbCaption" class="lb-caption"></div>
+      <div class="lb-controls">
+        <button id="lbPrev" class="lb-btn">← 이전</button>
+        <button id="lbNext" class="lb-btn">다음 →</button>
+      </div>
+    </div>
+  </div>
+
+<script src="data.js"></script>
+<script>
+const VENUES = window.APP_VENUES || [];
+const AUTHORS = window.APP_AUTHORS || [];
+
+const authorLabel = {};
+AUTHORS.forEach(a => { authorLabel[a.id] = a.name.split(" (")[0]; });
+
+let state = {
+  query: "",
+  region: "all",
+  author: "all",
+  activeVenueId: null,
+  detailAuthorFilter: "all",
+  lbPhotos: [],
+  lbIndex: 0
+};
+
+const searchInput = document.getElementById("searchInput");
+const clearBtn = document.getElementById("clearBtn");
+const authorFiltersEl = document.getElementById("authorFilters");
+const venueGrid = document.getElementById("venueGrid");
+const resultCount = document.getElementById("resultCount");
+const detailOverlay = document.getElementById("detailOverlay");
+const detailTitle = document.getElementById("detailTitle");
+const detailSub = document.getElementById("detailSub");
+const detailContent = document.getElementById("detailContent");
+const lightbox = document.getElementById("lightbox");
+const lbImg = document.getElementById("lbImg");
+const lbCaption = document.getElementById("lbCaption");
+const lbCounter = document.getElementById("lbCounter");
+
+function renderAuthorChips() {
+  const chips = [
+    `<button class="chip ${state.author === 'all' ? 'active' : ''}" data-author="all">전체 작가</button>`,
+    ...AUTHORS.map(a => `<button class="chip ${state.author === a.id ? 'active' : ''}" data-author="${a.id}">${a.name.split(" (")[0]}</button>`)
+  ];
+  authorFiltersEl.innerHTML = chips.join("");
+}
+
+function getFilteredVenues() {
+  const q = state.query.trim().toLowerCase();
+  return VENUES.filter(v => {
+    if (state.region !== "all" && v.region !== state.region) return false;
+    if (state.author !== "all" && !v.authorIds.includes(state.author)) return false;
+    if (!q) return true;
+    const hay = [
+      v.name, v.region, v.summary, v.address, v.type, v.lightingLevel, v.lightingDetail,
+      ...(v.tags || []),
+      ...(v.cautions || []),
+      ...(v.shootingPoints || []),
+      ...v.photos.map(p => p.title + " " + p.desc + " " + p.source)
+    ].join(" ").toLowerCase();
+    return q.split(/\s+/).every(tok => hay.includes(tok));
+  });
+}
+
+function renderGrid() {
+  const list = getFilteredVenues();
+  const totalPhotos = list.reduce((sum, v) => sum + v.photos.length, 0);
+  resultCount.textContent = `${list.length}개 베뉴 · 사진 ${totalPhotos}장`;
+
+  if (list.length === 0) {
+    venueGrid.innerHTML = `<div class="empty">조건에 맞는 베뉴가 없어요.<br>검색어나 지역·작가 필터를 바꿔 보세요.</div>`;
+    return;
+  }
+
+  venueGrid.innerHTML = list.map(v => {
+    const toneClass = v.lightingTone === "warn" ? "badge-warn" : v.lightingTone === "info" ? "badge-info" : "badge-ok";
+    const authorBadges = v.authorIds.slice(0, 3).map(aid => `<span class="badge badge-neutral">${authorLabel[aid] || aid}</span>`).join("");
+    const extraCount = v.authorIds.length > 3 ? `<span class="badge badge-neutral">+${v.authorIds.length - 3}</span>` : "";
+
+    return `
+      <article class="card" onclick="openVenue('${v.id}')">
+        <img class="card-cover" src="${v.cover}" alt="${v.name}" loading="lazy">
+        <div class="card-body">
+          <div class="card-top">
+            <h3 class="venue-name">${v.name}</h3>
+            <span class="region-tag">${v.region}</span>
+          </div>
+          <p class="card-summary">${v.summary}</p>
+          <div class="badges">
+            <span class="badge ${toneClass}">${v.lightingLevel}</span>
+            <span class="badge badge-neutral">${v.photos.length}장</span>
+            ${authorBadges}${extraCount}
+          </div>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+window.openVenue = function(id) {
+  state.activeVenueId = id;
+  state.detailAuthorFilter = state.author !== "all" ? state.author : "all";
+  renderDetail();
+  detailOverlay.classList.add("open");
+  detailOverlay.scrollTop = 0;
+  document.body.classList.add("no-scroll");
+};
+
+function closeDetail() {
+  detailOverlay.classList.remove("open");
+  document.body.classList.remove("no-scroll");
+  state.activeVenueId = null;
+}
+
+window.setDetailAuthor = function(aid) {
+  state.detailAuthorFilter = aid;
+  renderDetail();
+};
+
+function renderDetail() {
+  const v = VENUES.find(x => x.id === state.activeVenueId);
+  if (!v) return;
+
+  detailTitle.textContent = v.name;
+  detailSub.textContent = `${v.region} · ${v.lightingLevel} · 사진 ${v.photos.length}장`;
+
+  const memoKey = `vb_memo_${v.id}`;
+  const savedMemo = localStorage.getItem(memoKey) || "";
+
+  // Group counts per source/authorId
+  const authorCounts = {};
+  v.photos.forEach(p => {
+    const key = p.authorId;
+    authorCounts[key] = (authorCounts[key] || 0) + 1;
+  });
+
+  const filterKeys = Object.keys(authorCounts);
+  if (state.detailAuthorFilter !== "all" && !authorCounts[state.detailAuthorFilter]) {
+    state.detailAuthorFilter = "all";
+  }
+
+  const visiblePhotos = state.detailAuthorFilter === "all"
+    ? v.photos
+    : v.photos.filter(p => p.authorId === state.detailAuthorFilter);
+
+  const cautionsHtml = (v.cautions && v.cautions.length)
+    ? `<div class="callout"><strong>촬영·협업 주의</strong><ul class="bullets" style="margin-top:6px; color:inherit;">${v.cautions.map(c => `<li>${c}</li>`).join("")}</ul></div>`
+    : "";
+
+  const pointsHtml = (v.shootingPoints && v.shootingPoints.length)
+    ? `<div class="info-box"><strong style="font-size:13.5px;">핵심 촬영 포인트</strong><ul class="bullets">${v.shootingPoints.map(pt => `<li>${pt}</li>`).join("")}</ul></div>`
+    : "";
+
+  const tabsHtml = `
+    <div class="tabs">
+      <button class="tab-btn ${state.detailAuthorFilter === 'all' ? 'active' : ''}" onclick="setDetailAuthor('all')">전체 (${v.photos.length})</button>
+      ${filterKeys.map(k => {
+        const label = authorLabel[k] || (v.photos.find(p => p.authorId === k)?.source || k);
+        return `<button class="tab-btn ${state.detailAuthorFilter === k ? 'active' : ''}" onclick="setDetailAuthor('${k}')">${label} (${authorCounts[k]})</button>`;
+      }).join("")}
+    </div>
+  `;
+
+  detailContent.innerHTML = `
+    <div class="info-box">
+      <div class="info-row"><span class="info-label">위치</span><span>${v.address || v.region}</span></div>
+      ${v.type ? `<div class="info-row"><span class="info-label">유형</span><span>${v.type}</span></div>` : ""}
+      <div class="info-row"><span class="info-label">조명 특징</span><span>${v.lightingDetail}</span></div>
+    </div>
+    ${cautionsHtml}
+    ${pointsHtml}
+    ${tabsHtml}
+    <div class="photo-list">
+      ${visiblePhotos.map((p, idx) => `
+        <div class="photo-card" onclick="openLightbox(${idx})">
+          <img src="${p.src}" alt="${p.title}" loading="lazy">
+          <div class="photo-meta">
+            <div class="photo-head">
+              <span class="photo-concept">${p.title}</span>
+              <span class="photo-source">${p.source}</span>
+            </div>
+            <p class="photo-desc">${p.desc}</p>
+          </div>
+        </div>
+      `).join("")}
+    </div>
+    <div class="info-box memo-box">
+      <strong style="font-size:13.5px;">현장 메모 (자동 저장)</strong>
+      <textarea id="venueMemo" placeholder="답사 내용, 담당자 연락처, 실제 빛 방향, 주차 팁 등을 적어 두세요...">${savedMemo.replace(/</g, "&lt;")}</textarea>
+      <div id="memoStatus" class="memo-status">${savedMemo ? "저장됨" : "입력하면 바로 저장돼요"}</div>
+    </div>
+  `;
+
+  window._currentVisiblePhotos = visiblePhotos;
+
+  const memoEl = document.getElementById("venueMemo");
+  const memoStatus = document.getElementById("memoStatus");
+  memoEl.addEventListener("input", () => {
+    localStorage.setItem(memoKey, memoEl.value);
+    memoStatus.textContent = "저장됨 (" + new Date().toLocaleTimeString("ko-KR", { hour: "2-digit", minute: "2-digit" }) + ")";
+  });
+}
+
+window.openLightbox = function(idx) {
+  const photos = window._currentVisiblePhotos || [];
+  if (!photos.length) return;
+  state.lbPhotos = photos;
+  state.lbIndex = idx;
+  updateLightbox();
+  lightbox.classList.add("open");
+};
+
+function updateLightbox() {
+  const p = state.lbPhotos[state.lbIndex];
+  if (!p) return;
+  lbImg.src = p.src;
+  lbCaption.innerHTML = `<strong>${p.title}</strong> (${p.source})<br>${p.desc}`;
+  lbCounter.textContent = `${state.lbIndex + 1} / ${state.lbPhotos.length}`;
+}
+
+document.getElementById("lbClose").addEventListener("click", () => lightbox.classList.remove("open"));
+document.getElementById("lbPrev").addEventListener("click", () => {
+  state.lbIndex = (state.lbIndex - 1 + state.lbPhotos.length) % state.lbPhotos.length;
+  updateLightbox();
+});
+document.getElementById("lbNext").addEventListener("click", () => {
+  state.lbIndex = (state.lbIndex + 1) % state.lbPhotos.length;
+  updateLightbox();
+});
+document.getElementById("detailBack").addEventListener("click", closeDetail);
+
+searchInput.addEventListener("input", (e) => {
+  state.query = e.target.value;
+  clearBtn.classList.toggle("visible", state.query.length > 0);
+  renderGrid();
+});
+
+clearBtn.addEventListener("click", () => {
+  searchInput.value = "";
+  state.query = "";
+  clearBtn.classList.remove("visible");
+  renderGrid();
+});
+
+document.getElementById("regionFilters").addEventListener("click", (e) => {
+  const btn = e.target.closest(".chip");
+  if (!btn) return;
+  document.querySelectorAll("#regionFilters .chip").forEach(c => c.classList.remove("active"));
+  btn.classList.add("active");
+  state.region = btn.dataset.region;
+  renderGrid();
+});
+
+authorFiltersEl.addEventListener("click", (e) => {
+  const btn = e.target.closest(".chip");
+  if (!btn) return;
+  state.author = btn.dataset.author;
+  renderAuthorChips();
+  renderGrid();
+});
+
+renderAuthorChips();
+renderGrid();
+
+/* ---------- 홈 화면 앱(PWA) 지원 ---------- */
+
+const isStandalone = window.navigator.standalone === true ||
+  window.matchMedia("(display-mode: standalone)").matches;
+const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
+
+// 아이폰 사파리에서 아직 홈 화면 앱으로 열지 않았을 때만 안내
+(function () {
+  const hint = document.getElementById("installHint");
+  const closeBtn = document.getElementById("installHintClose");
+  if (!hint || isStandalone || !isIOS) return;
+  if (localStorage.getItem("vb_install_hint_dismissed") === "1") return;
+  hint.hidden = false;
+  closeBtn.addEventListener("click", () => {
+    hint.hidden = true;
+    localStorage.setItem("vb_install_hint_dismissed", "1");
+  });
+})();
+
+// 서비스 워커 등록
+const swReady = ("serviceWorker" in navigator)
+  ? navigator.serviceWorker.register("sw.js").catch((err) => {
+      console.warn("서비스 워커 등록 실패:", err);
+      return null;
+    })
+  : Promise.resolve(null);
+
+// 사진 주소 모으기 (data: 이미지는 제외)
+function collectImageUrls() {
+  const set = new Set();
+  const add = (src) => {
+    if (!src || src.indexOf("data:") === 0) return;
+    try { set.add(new URL(src, location.href).href); } catch (e) {}
+  };
+  VENUES.forEach((v) => {
+    add(v.cover);
+    (v.photos || []).forEach((p) => add(p.src));
+  });
+  return Array.from(set);
+}
+
+// 오프라인 저장: 모든 사진을 캐시에 미리 받아 두기
+const saveBtn = document.getElementById("saveOfflineBtn");
+let savingOffline = false;
+
+if (saveBtn) {
+  saveBtn.addEventListener("click", async () => {
+    if (savingOffline) return;
+    if (!("serviceWorker" in navigator) || !navigator.onLine) {
+      saveBtn.textContent = navigator.onLine ? "이 브라우저에서는 지원되지 않아요" : "인터넷 연결 후 다시 시도해 주세요";
+      return;
+    }
+
+    savingOffline = true;
+    saveBtn.disabled = true;
+    saveBtn.textContent = "저장 준비 중…";
+
+    const urls = collectImageUrls();
+    if (!urls.length) {
+      saveBtn.textContent = "저장할 사진이 없어요";
+      savingOffline = false;
+      saveBtn.disabled = false;
+      return;
+    }
+
+    const reg = await swReady;
+    let controller = navigator.serviceWorker.controller;
+    for (let i = 0; i < 30 && !controller; i++) {
+      await new Promise((r) => setTimeout(r, 100));
+      controller = navigator.serviceWorker.controller;
+    }
+
+    if (!controller || !reg) {
+      saveBtn.textContent = "잠시 후 다시 시도해 주세요";
+      saveBtn.disabled = false;
+      savingOffline = false;
+      return;
+    }
+
+    navigator.serviceWorker.addEventListener("message", function onMsg(e) {
+      const d = e.data || {};
+      if (d.type === "CACHE_PROGRESS") {
+        saveBtn.textContent = `저장 중 ${d.done}/${d.total}`;
+      } else if (d.type === "CACHE_DONE") {
+        navigator.serviceWorker.removeEventListener("message", onMsg);
+        const ok = d.total - d.failed;
+        saveBtn.textContent = d.failed ? `오프라인 저장 ${ok}/${d.total} (${d.failed}장 실패)` : "오프라인 저장 완료 ✓";
+        saveBtn.disabled = false;
+        savingOffline = false;
+        setTimeout(() => { saveBtn.textContent = "사진 오프라인 저장"; }, 6000);
+      }
+    });
+
+    controller.postMessage({ type: "CACHE_IMAGES", urls: urls });
+  });
+}
+</script>
+</body>
+</html>
