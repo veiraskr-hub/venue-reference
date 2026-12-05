@@ -2,7 +2,7 @@
    앱 셸은 캐시 우선(+백그라운드 갱신), 사진은 캐시 우선으로 저장해 현장에서
    전파가 약해도 이미 본 사진은 바로 열리게 합니다. */
 
-const VERSION = 'vb-venue-1.1.0';
+const VERSION = 'vb-venue-1.2.0';
 const SHELL_CACHE = VERSION + '-shell';
 const IMAGE_CACHE = VERSION + '-images';
 

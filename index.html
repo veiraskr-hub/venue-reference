@@ -933,7 +933,10 @@ function updateLightbox() {
   const p = state.lbPhotos[state.lbIndex];
   if (!p) return;
   lbImg.src = p.src;
-  lbCaption.innerHTML = `<strong>${p.title}</strong> (${p.source})<br>${p.desc}`;
+  const lbSrc = p.sourceUrl
+    ? `<br><a href="${p.sourceUrl}" target="_blank" rel="noopener" style="color:#8ab4f8;text-decoration:underline;">원문 글 보기 ↗</a>`
+    : "";
+  lbCaption.innerHTML = `<strong>${p.title}</strong> (${p.source})<br>${p.desc}${lbSrc}`;
   lbCounter.textContent = `${state.lbIndex + 1} / ${state.lbPhotos.length}`;
 }
 

@@ -89,6 +89,17 @@ window.APP_AUTHORS = [
       "짝꿍 소개 할인 운영",
       "가격은 1:1 견적"
     ]
+  },
+  {
+    "id": "raysnap",
+    "name": "레이 스냅 (RAYSNAP)",
+    "base": "대전",
+    "serviceArea": "대전·천안·청주 (블로그 글 제목 기준, 그 외 지역 미확인)",
+    "tone": "채도 높고 화사한 톤. 하늘·잔디를 파랗고 선명하게 살리고 인물 피부는 밝게 올린다. 야외 하이라이트가 강해 역광·노을 컷이 많음(이번에 확인한 2장 기준).",
+    "products": [
+      "돌스냅·본식스냅 병행 (블로그 글 기준)",
+      "상품 구성·가격 미확인 — 이번 재조사에서 새로 확인한 작가"
+    ]
   }
 ];
 
@@ -399,7 +410,8 @@ window.APP_VENUES = [
       "동서대로"
     ],
     "authorIds": [
-      "unniecam"
+      "unniecam",
+      "hwanfilm"
     ],
     "photos": [
       {
@@ -422,6 +434,69 @@ window.APP_VENUES = [
         "source": "언니의 카메라 (씨스터스냅)",
         "authorId": "unniecam",
         "desc": "리스와 단상, 좌석을 함께 담은 홀 와이드. 늦은 오후~밤 조명의 따뜻한 색."
+      },
+      {
+        "title": "언니의 카메라 (씨스터스냅) · 야경 창가 돌상 테이블",
+        "src": "images/authors/unniecam-radomus-04.jpg",
+        "source": "언니의 카메라 (씨스터스냅)",
+        "authorId": "unniecam",
+        "desc": "밤 창밖 도시 불빛을 배경으로 한 돌상 와이드. 홀 조명이 테이블만 밝혀 인물이 떠 보이고, 라도무스 늦은 오후 타임의 대표 무드다.",
+        "sourceUrl": "https://blog.naver.com/sistercamera/222622834800",
+        "evidence": "글 제목 \"라도무스 돌잔치/돌스냅\" 또는 \"라도무스 아시시홀 본식스냅\" 명시. 아치 창·드레이프 커튼·우드 슬랫 홀이 사진과 일치."
+      },
+      {
+        "title": "언니의 카메라 (씨스터스냅) · 복도 플라워 러너 걷기",
+        "src": "images/authors/unniecam-radomus-05.jpg",
+        "source": "언니의 카메라 (씨스터스냅)",
+        "authorId": "unniecam",
+        "desc": "양쪽에 플라워 러너가 놓인 긴 복도를 걷는 가족. 우드 슬랫 벽과 바닥 반사가 원근을 만들고 복도 끝 문이 프레임이 된다.",
+        "sourceUrl": "https://blog.naver.com/sistercamera/222622834800",
+        "evidence": "글 제목 \"라도무스 돌잔치/돌스냅\" 또는 \"라도무스 아시시홀 본식스냅\" 명시. 아치 창·드레이프 커튼·우드 슬랫 홀이 사진과 일치."
+      },
+      {
+        "title": "언니의 카메라 (씨스터스냅) · 낮 창가 돌상 테이블",
+        "src": "images/authors/unniecam-radomus-06.jpg",
+        "source": "언니의 카메라 (씨스터스냅)",
+        "authorId": "unniecam",
+        "desc": "통창 너머 도시 전경이 보이는 낮 돌상 테이블. 창광이 강해 테이블 하이라이트가 날아가기 쉬워 노출을 낮추는 편이 안전하다.",
+        "sourceUrl": "https://blog.naver.com/sistercamera/222914222764",
+        "evidence": "글 제목 \"라도무스 돌잔치/돌스냅\" 또는 \"라도무스 아시시홀 본식스냅\" 명시. 아치 창·드레이프 커튼·우드 슬랫 홀이 사진과 일치."
+      },
+      {
+        "title": "언니의 카메라 (씨스터스냅) · 아치 홀 빈 홀 전경",
+        "src": "images/authors/unniecam-radomus-07.jpg",
+        "source": "언니의 카메라 (씨스터스냅)",
+        "authorId": "unniecam",
+        "desc": "아치 창과 흰 커튼, 원형 테이블이 늘어선 홀 전경. 행사 전 빈 공간이라 조명과 동선을 그대로 볼 수 있는 답사용 컷.",
+        "sourceUrl": "https://blog.naver.com/sistercamera/222914222764",
+        "evidence": "글 제목 \"라도무스 돌잔치/돌스냅\" 또는 \"라도무스 아시시홀 본식스냅\" 명시. 아치 창·드레이프 커튼·우드 슬랫 홀이 사진과 일치."
+      },
+      {
+        "title": "언니의 카메라 (씨스터스냅) · 연회장 긴 테이블 플라워 러너",
+        "src": "images/authors/unniecam-radomus-08.jpg",
+        "source": "언니의 카메라 (씨스터스냅)",
+        "authorId": "unniecam",
+        "desc": "긴 테이블 위 플라워 러너와 유리잔. 창가 자연광과 펜던트가 섞여 유리 반사가 많으니 각도를 조절해야 한다.",
+        "sourceUrl": "https://blog.naver.com/sistercamera/222914222764",
+        "evidence": "글 제목 \"라도무스 돌잔치/돌스냅\" 또는 \"라도무스 아시시홀 본식스냅\" 명시. 아치 창·드레이프 커튼·우드 슬랫 홀이 사진과 일치."
+      },
+      {
+        "title": "환필름 · 본식 홀 전경 (돌잔치 아님)",
+        "src": "images/authors/hwanfilm-radomus-01.jpg",
+        "source": "환필름",
+        "authorId": "hwanfilm",
+        "desc": "본식 입장 직전의 홀 전경. 하객석 조명을 낮추고 스포트라이트만 남긴 상태라 돌잔치와 조도 조건이 다르다. 홀 규모와 동선 참고용.",
+        "sourceUrl": "https://blog.naver.com/youbest993/223444315955",
+        "evidence": "글 제목 \"라도무스 돌잔치/돌스냅\" 또는 \"라도무스 아시시홀 본식스냅\" 명시. 아치 창·드레이프 커튼·우드 슬랫 홀이 사진과 일치."
+      },
+      {
+        "title": "환필름 · 본식 단상 전경 (돌잔치 아님)",
+        "src": "images/authors/hwanfilm-radomus-02.jpg",
+        "source": "환필름",
+        "authorId": "hwanfilm",
+        "desc": "드레이프 커튼 배경의 단상과 플라워 러너. 본식 조명 기준이라 밝고 평평하며, 돌잔치 때는 홀 조명이 더 어둡다.",
+        "sourceUrl": "https://blog.naver.com/youbest993/223444315955",
+        "evidence": "글 제목 \"라도무스 돌잔치/돌스냅\" 또는 \"라도무스 아시시홀 본식스냅\" 명시. 아치 창·드레이프 커튼·우드 슬랫 홀이 사진과 일치."
       }
     ]
   },
@@ -458,7 +533,9 @@ window.APP_VENUES = [
     ],
     "authorIds": [
       "hwanfilm",
-      "kwon"
+      "kwon",
+      "moonshine",
+      "unniecam"
     ],
     "photos": [
       {
@@ -502,6 +579,42 @@ window.APP_VENUES = [
         "source": "권용호 스냅",
         "authorId": "kwon",
         "desc": "아빠가 아이에게 뽀뽀하는 감정 컷. 피부 밝고 색 선명."
+      },
+      {
+        "title": "문샤인포토 · 실내 돌상·가족 (문샤인 톤)",
+        "src": "images/authors/moonshine-trace-01.jpg",
+        "source": "문샤인포토",
+        "authorId": "moonshine",
+        "desc": "흰 벽과 풍선, 생화 돌상 앞 가족 4인. 창광이 부드러워 얼굴 대비가 낮고 크림 톤으로 정리된다.",
+        "sourceUrl": "https://blog.naver.com/moonshine_photo/224145146782",
+        "evidence": "글 제목·본문에 대전 트레이스 명시. 흰 벽·큰 창·정원 화분 테라스가 사진과 일치."
+      },
+      {
+        "title": "문샤인포토 · 정원 입구 소품·아기",
+        "src": "images/authors/moonshine-trace-02.jpg",
+        "source": "문샤인포토",
+        "authorId": "moonshine",
+        "desc": "화분과 우드 카트, 안내판이 놓인 정원 입구. 나무 그늘 확산광이라 그림자가 부드럽고 초록이 배경을 채운다.",
+        "sourceUrl": "https://blog.naver.com/moonshine_photo/224145146782",
+        "evidence": "글 제목·본문에 대전 트레이스 명시. 흰 벽·큰 창·정원 화분 테라스가 사진과 일치."
+      },
+      {
+        "title": "환필름 · 돌상 테이블·핑크 플라워 (환필름 톤)",
+        "src": "images/authors/hwanfilm-trace-04.jpg",
+        "source": "환필름",
+        "authorId": "hwanfilm",
+        "desc": "벽을 채운 핑크·화이트 플라워와 돌상. 하이라이트를 살린 하이키라 꽃잎이 밝게 표현되고 벽은 회색으로 정리된다.",
+        "sourceUrl": "https://blog.naver.com/youbest993/224484083028",
+        "evidence": "글 제목·본문에 대전 트레이스 명시. 흰 벽·큰 창·정원 화분 테라스가 사진과 일치."
+      },
+      {
+        "title": "언니의 카메라 (씨스터스냅) · 유리문 앞 아빠와 아들",
+        "src": "images/authors/unniecam-trace-01.jpg",
+        "source": "언니의 카메라 (씨스터스냅)",
+        "authorId": "unniecam",
+        "desc": "큰 유리문 옆에서 손을 흔드는 아빠와 아이. 창밖 확산광이 들어와 얼굴이 고르고, 전경의 꽃이 보케로 프레임을 만든다.",
+        "sourceUrl": "https://blog.naver.com/sistercamera/224394069147",
+        "evidence": "글 제목·본문에 대전 트레이스 명시. 흰 벽·큰 창·정원 화분 테라스가 사진과 일치."
       }
     ]
   },
@@ -538,7 +651,9 @@ window.APP_VENUES = [
     ],
     "authorIds": [
       "hwanfilm",
-      "kwon"
+      "kwon",
+      "unniecam",
+      "moonshine"
     ],
     "photos": [
       {
@@ -568,6 +683,60 @@ window.APP_VENUES = [
         "source": "권용호 스냅",
         "authorId": "kwon",
         "desc": "마당에 놓인 이젤·의자·조명 세팅. 인물 없이 공간과 연출을 보여주는 환경컷."
+      },
+      {
+        "title": "언니의 카메라 (씨스터스냅) · 실내 돌상 테이블·풍선 천장",
+        "src": "images/authors/unniecam-mama-01.jpg",
+        "source": "언니의 카메라 (씨스터스냅)",
+        "authorId": "unniecam",
+        "desc": "흰 벽과 콘크리트 바닥, 천장에 매단 풍선과 돌상. 창광이 부드럽게 들어와 하이라이트가 크게 날지 않고 아이 얼굴이 고르게 나온다.",
+        "sourceUrl": "https://blog.naver.com/sistercamera/224501259215",
+        "evidence": "글 제목·본문에 대전 마마키친 명시. \"MAMA KITCHEN\" 카트 간판, 측백나무 정원, 흰 홀 돌상이 사진과 일치."
+      },
+      {
+        "title": "언니의 카메라 (씨스터스냅) · MAMA KITCHEN 카트 포토존",
+        "src": "images/authors/unniecam-mama-02.jpg",
+        "source": "언니의 카메라 (씨스터스냅)",
+        "authorId": "unniecam",
+        "desc": "정원의 흰 카트와 가로등을 배경으로 한 가족. 간판이 상호를 확인시켜 주는 환경컷이고, 카트가 인물을 감싸 구도가 안정적이다.",
+        "sourceUrl": "https://blog.naver.com/sistercamera/224501259215",
+        "evidence": "글 제목·본문에 대전 마마키친 명시. \"MAMA KITCHEN\" 카트 간판, 측백나무 정원, 흰 홀 돌상이 사진과 일치."
+      },
+      {
+        "title": "언니의 카메라 (씨스터스냅) · 정원 스트링라이트 세리머니",
+        "src": "images/authors/unniecam-mama-03.jpg",
+        "source": "언니의 카메라 (씨스터스냅)",
+        "authorId": "unniecam",
+        "desc": "잔디에 깔린 흰 러너와 스트링라이트 사이를 걷는 부모와 아이. 측백나무 벽이 배경을 어둡게 정리해 인물이 분리된다.",
+        "sourceUrl": "https://blog.naver.com/sistercamera/224501259215",
+        "evidence": "글 제목·본문에 대전 마마키친 명시. \"MAMA KITCHEN\" 카트 간판, 측백나무 정원, 흰 홀 돌상이 사진과 일치."
+      },
+      {
+        "title": "문샤인포토 · 돌상 테이블 와이드 (문샤인 톤)",
+        "src": "images/authors/moonshine-mama-01.jpg",
+        "source": "문샤인포토",
+        "authorId": "moonshine",
+        "desc": "흰 커튼·풍선·생화 돌상을 담은 와이드. 크림·베이지 저대비로 정리돼 같은 공간도 씨스터스냅과 다르게 보인다.",
+        "sourceUrl": "https://blog.naver.com/moonshine_photo/224490615533",
+        "evidence": "글 제목·본문에 대전 마마키친 명시. \"MAMA KITCHEN\" 카트 간판, 측백나무 정원, 흰 홀 돌상이 사진과 일치."
+      },
+      {
+        "title": "문샤인포토 · 소품장 앞 가족",
+        "src": "images/authors/moonshine-mama-02.jpg",
+        "source": "문샤인포토",
+        "authorId": "moonshine",
+        "desc": "우드 소품장과 모자·과일 소품 앞의 가족. 마마키친 소품을 그대로 활용한 컷으로 실내 소품존 분위기를 보여 준다.",
+        "sourceUrl": "https://blog.naver.com/moonshine_photo/224490615533",
+        "evidence": "글 제목·본문에 대전 마마키친 명시. \"MAMA KITCHEN\" 카트 간판, 측백나무 정원, 흰 홀 돌상이 사진과 일치."
+      },
+      {
+        "title": "권용호 스냅 · 병풍 돌상 테이블 가족 7인",
+        "src": "images/authors/kwon-mama-02.jpg",
+        "source": "권용호 스냅",
+        "authorId": "kwon",
+        "desc": "병풍을 배경으로 7인이 돌상 테이블에 모인 컷. 정면 대칭에 가까운 상업 톤이고 웜 조명 아래 한복 색이 진하게 올라온다.",
+        "sourceUrl": "https://blog.naver.com/soulgraphy7942/224503920950",
+        "evidence": "글 제목·본문에 대전 마마키친 명시. \"MAMA KITCHEN\" 카트 간판, 측백나무 정원, 흰 홀 돌상이 사진과 일치."
       }
     ]
   },
@@ -954,7 +1123,9 @@ window.APP_VENUES = [
       "가드니아홀",
       "사전답사"
     ],
-    "authorIds": [],
+    "authorIds": [
+      "lucypaul"
+    ],
     "photos": [
       {
         "title": "① 외관·간판 (도착 컷)",
@@ -990,6 +1161,51 @@ window.APP_VENUES = [
         "source": "블로거 '안젤라'",
         "authorId": "angela",
         "desc": "홀과 분리된 식사 공간. 주광색 다운라이트로 밝고 고른 조도."
+      },
+      {
+        "title": "루시앤폴 스냅 · 벽돌 벽·샹들리에 포토테이블",
+        "src": "images/authors/lucypaul-siempre-01.jpg",
+        "source": "루시앤폴 스냅",
+        "authorId": "lucypaul",
+        "desc": "이끼 낀 벽돌 벽과 샹들리에 아래 놓인 액자·생화 포토테이블. 웜 샹들리에와 쿨 창광이 섞여 화이트밸런스를 잡기 어려운 구간.",
+        "sourceUrl": "https://blog.naver.com/lucynpaul_snap/223243374859",
+        "evidence": "글 제목 \"청주 시엠프레 돌잔치 스냅\", 본문 \"오늘 소개할 가족은 청주 시엠프레에서 진행한 돌잔치 가족\" — 벽돌 벽·샹들리에·검은 천장 스트링라이트가 시엠프레 가드니아홀과 일치."
+      },
+      {
+        "title": "루시앤폴 스냅 · 스트링라이트 보케 가족",
+        "src": "images/authors/lucypaul-siempre-02.jpg",
+        "source": "루시앤폴 스냅",
+        "authorId": "lucypaul",
+        "desc": "검은 천장의 스트링라이트를 보케로 날린 가족 3인. 배경이 어두워 인물이 분리되고, 웜 조명이 얼굴에 닿는 각도가 중요하다.",
+        "sourceUrl": "https://blog.naver.com/lucynpaul_snap/223243374859",
+        "evidence": "글 제목 \"청주 시엠프레 돌잔치 스냅\", 본문 \"오늘 소개할 가족은 청주 시엠프레에서 진행한 돌잔치 가족\" — 벽돌 벽·샹들리에·검은 천장 스트링라이트가 시엠프레 가드니아홀과 일치."
+      },
+      {
+        "title": "루시앤폴 스냅 · 흰 커튼 앞 가족 4인",
+        "src": "images/authors/lucypaul-siempre-03.jpg",
+        "source": "루시앤폴 스냅",
+        "authorId": "lucypaul",
+        "desc": "흰 커튼을 배경으로 한 가족컷. 커튼 반사로 얼굴 그림자가 적고, 파스텔 톤이 시엠프레 실내에서도 유지된다.",
+        "sourceUrl": "https://blog.naver.com/lucynpaul_snap/223243374859",
+        "evidence": "글 제목 \"청주 시엠프레 돌잔치 스냅\", 본문 \"오늘 소개할 가족은 청주 시엠프레에서 진행한 돌잔치 가족\" — 벽돌 벽·샹들리에·검은 천장 스트링라이트가 시엠프레 가드니아홀과 일치."
+      },
+      {
+        "title": "루시앤폴 스냅 · 창가 바닥 반사 아이 단독",
+        "src": "images/authors/lucypaul-siempre-04.jpg",
+        "source": "루시앤폴 스냅",
+        "authorId": "lucypaul",
+        "desc": "광택 바닥과 큰 창가에서 기는 아이. 바닥 반사가 하이라이트를 만들고 창광이 측광으로 들어와 얼굴이 밝게 살아난다.",
+        "sourceUrl": "https://blog.naver.com/lucynpaul_snap/223243374859",
+        "evidence": "글 제목 \"청주 시엠프레 돌잔치 스냅\", 본문 \"오늘 소개할 가족은 청주 시엠프레에서 진행한 돌잔치 가족\" — 벽돌 벽·샹들리에·검은 천장 스트링라이트가 시엠프레 가드니아홀과 일치."
+      },
+      {
+        "title": "루시앤폴 스냅 · 돌상 테이블 와이드",
+        "src": "images/authors/lucypaul-siempre-05.jpg",
+        "source": "루시앤폴 스냅",
+        "authorId": "lucypaul",
+        "desc": "흰 커튼 배경의 돌상 테이블 전경. 좌우 촛불과 생화가 프레임을 만들고, 바닥 반사까지 담기는 홀 구조를 보여 준다.",
+        "sourceUrl": "https://blog.naver.com/lucynpaul_snap/223243374859",
+        "evidence": "글 제목 \"청주 시엠프레 돌잔치 스냅\", 본문 \"오늘 소개할 가족은 청주 시엠프레에서 진행한 돌잔치 가족\" — 벽돌 벽·샹들리에·검은 천장 스트링라이트가 시엠프레 가드니아홀과 일치."
       }
     ]
   },
@@ -1124,7 +1340,10 @@ window.APP_VENUES = [
       "마산동"
     ],
     "authorIds": [
-      "aster"
+      "aster",
+      "unniecam",
+      "kwon",
+      "raysnap"
     ],
     "photos": [
       {
@@ -1140,6 +1359,78 @@ window.APP_VENUES = [
         "source": "아스테르스냅",
         "authorId": "aster",
         "desc": "호숫가 소나무 아래에서 아이를 들어올린 가족. 역동적인 야외 컷."
+      },
+      {
+        "title": "언니의 카메라 (씨스터스냅) · 테라베오 홀 실내 전경·하객석",
+        "src": "images/authors/unniecam-thelease-01.jpg",
+        "source": "언니의 카메라 (씨스터스냅)",
+        "authorId": "unniecam",
+        "desc": "벽돌 벽과 통유리창이 마주 보는 홀 전경. 창가 자연광과 천장 간접등이 섞여 하객석은 어둡고 창가가 밝다. 행사 시작 전 세팅과 동선을 볼 수 있는 환경컷.",
+        "sourceUrl": "https://blog.naver.com/sistercamera/223676367348",
+        "evidence": "글 제목·본문에 대전 더리스(테라베오) 명시. 본문 \"더리스 자리에 카페가 들어서고 돌잔치는 테라베오 건물 위치에서 진행\" — 벽돌 벽·통창 홀과 대청호 잔디가 사진과 일치."
+      },
+      {
+        "title": "언니의 카메라 (씨스터스냅) · 벽돌 벽 돌상 테이블·아이",
+        "src": "images/authors/unniecam-thelease-02.jpg",
+        "source": "언니의 카메라 (씨스터스냅)",
+        "authorId": "unniecam",
+        "desc": "벽돌 벽과 흰 커튼 사이에 놓인 돌상. 창으로 들어오는 측광이 테이블을 밝히고 벽돌은 따뜻하게 남는다. 벽에 건 1주년 리스와 풍선이 프레임 역할.",
+        "sourceUrl": "https://blog.naver.com/sistercamera/223676367348",
+        "evidence": "글 제목·본문에 대전 더리스(테라베오) 명시. 본문 \"더리스 자리에 카페가 들어서고 돌잔치는 테라베오 건물 위치에서 진행\" — 벽돌 벽·통창 홀과 대청호 잔디가 사진과 일치."
+      },
+      {
+        "title": "언니의 카메라 (씨스터스냅) · 대청호 잔디 가족 3인",
+        "src": "images/authors/unniecam-thelease-03.jpg",
+        "source": "언니의 카메라 (씨스터스냅)",
+        "authorId": "unniecam",
+        "desc": "대청호를 등지고 선 잔디 위 3인 정면. 흐린 날 확산광이라 얼굴 그림자가 거의 없고, 호수와 산이 밝게 날아가 배경이 정리된다.",
+        "sourceUrl": "https://blog.naver.com/sistercamera/223676367348",
+        "evidence": "글 제목·본문에 대전 더리스(테라베오) 명시. 본문 \"더리스 자리에 카페가 들어서고 돌잔치는 테라베오 건물 위치에서 진행\" — 벽돌 벽·통창 홀과 대청호 잔디가 사진과 일치."
+      },
+      {
+        "title": "언니의 카메라 (씨스터스냅) · 담쟁이 벤치 가족",
+        "src": "images/authors/unniecam-thelease-04.jpg",
+        "source": "언니의 카메라 (씨스터스냅)",
+        "authorId": "unniecam",
+        "desc": "붉게 물든 담쟁이 벽 앞 벤치에 앉힌 가족. 가을 색이 배경을 채워 의상 대비가 살고, 벤치가 자세를 잡아 준다.",
+        "sourceUrl": "https://blog.naver.com/sistercamera/223676367348",
+        "evidence": "글 제목·본문에 대전 더리스(테라베오) 명시. 본문 \"더리스 자리에 카페가 들어서고 돌잔치는 테라베오 건물 위치에서 진행\" — 벽돌 벽·통창 홀과 대청호 잔디가 사진과 일치."
+      },
+      {
+        "title": "권용호 스냅 · THE LEES 외관·테라스",
+        "src": "images/authors/kwon-thelease-01.jpg",
+        "source": "권용호 스냅",
+        "authorId": "kwon",
+        "desc": "간판이 보이는 외관과 테라스. 우산과 가로등이 동선을 만들고, 비 온 뒤 젖은 바닥이 반사광을 더한다. 도착 컷으로 쓰기 좋은 환경컷.",
+        "sourceUrl": "https://blog.naver.com/soulgraphy7942/222284394963",
+        "evidence": "글 제목·본문에 대전 더리스(테라베오) 명시. 본문 \"더리스 자리에 카페가 들어서고 돌잔치는 테라베오 건물 위치에서 진행\" — 벽돌 벽·통창 홀과 대청호 잔디가 사진과 일치."
+      },
+      {
+        "title": "권용호 스냅 · 흰 커튼 돌상 테이블 가족",
+        "src": "images/authors/kwon-thelease-02.jpg",
+        "source": "권용호 스냅",
+        "authorId": "kwon",
+        "desc": "흰 커튼을 배경으로 병풍과 생화 돌상 앞 3인. 테이블 촛불이 웜 톤을 더하고 커튼이 역광을 부드럽게 확산시킨다.",
+        "sourceUrl": "https://blog.naver.com/soulgraphy7942/222284394963",
+        "evidence": "글 제목·본문에 대전 더리스(테라베오) 명시. 본문 \"더리스 자리에 카페가 들어서고 돌잔치는 테라베오 건물 위치에서 진행\" — 벽돌 벽·통창 홀과 대청호 잔디가 사진과 일치."
+      },
+      {
+        "title": "레이 스냅 · 벽돌 벽 돌상 테이블 와이드",
+        "src": "images/authors/raysnap-thelease-01.jpg",
+        "source": "레이 스냅 (RAYSNAP)",
+        "authorId": "raysnap",
+        "desc": "벽돌 벽·흰 커튼·큰 창을 한 화면에 담은 돌상 와이드. 창 밖 파란 하늘과 초록이 함께 들어와 하이키 톤을 만든다.",
+        "sourceUrl": "https://blog.naver.com/raysnap1/224497306967",
+        "evidence": "글 제목·본문에 대전 더리스(테라베오) 명시. 본문 \"더리스 자리에 카페가 들어서고 돌잔치는 테라베오 건물 위치에서 진행\" — 벽돌 벽·통창 홀과 대청호 잔디가 사진과 일치."
+      },
+      {
+        "title": "레이 스냅 · 벽돌 건물 앞 잔디 걷기",
+        "src": "images/authors/raysnap-thelease-02.jpg",
+        "source": "레이 스냅 (RAYSNAP)",
+        "authorId": "raysnap",
+        "desc": "벽돌 건물과 대청호를 배경으로 걷는 가족. 낮은 앵글로 하늘을 살려 건물·호수·인물을 한 프레임에 담았다.",
+        "sourceUrl": "https://blog.naver.com/raysnap1/224497306967",
+        "evidence": "글 제목·본문에 대전 더리스(테라베오) 명시. 본문 \"더리스 자리에 카페가 들어서고 돌잔치는 테라베오 건물 위치에서 진행\" — 벽돌 벽·통창 홀과 대청호 잔디가 사진과 일치."
       }
     ]
   },
